@@ -43,3 +43,10 @@ form.addEventListener("submit", async (e) => {
     console.error(error);
   }
 });
+const themeSwitch = document.getElementById("themeSwitch");
+
+if (themeSwitch) {
+  themeSwitch.addEventListener("change", () => {
+    document.body.classList.toggle("day-mode", themeSwitch.checked);
+  });
+}
